@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" rx="88" fill="#0b0a14"/>
+  <g transform="translate(200 200) scale(.86) translate(-180 -220)">
+  <defs>
+    <linearGradient id="g-d" gradientUnits="userSpaceOnUse" x1="50" y1="90" x2="320" y2="350">
+      <stop offset="0" stop-color="#4ee89b"/>
+      <stop offset="0.38" stop-color="#6fb7a6"/>
+      <stop offset="0.62" stop-color="#a45ee8"/>
+      <stop offset="1" stop-color="#b13fe0"/>
+    </linearGradient>
+    <linearGradient id="g-l" gradientUnits="userSpaceOnUse" x1="90" y1="180" x2="145" y2="265">
+      <stop offset="0" stop-color="#4ee89b"/><stop offset="1" stop-color="#6fb7a6"/>
+    </linearGradient>
+    <linearGradient id="g-r" gradientUnits="userSpaceOnUse" x1="195" y1="180" x2="250" y2="265">
+      <stop offset="0" stop-color="#9a6be0"/><stop offset="1" stop-color="#b13fe0"/>
+    </linearGradient>
+  </defs>
+  <!-- corpo do D: tubo com abertura na haste esquerda -->
+  <path d="M62 190V120Q62 90 92 90H200A120 135 0 0 1 200 360H92Q62 360 62 330V262"
+        fill="none" stroke="url(#g-d)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- brilho de vidro na borda superior esquerda -->
+  <path d="M54 186V122Q54 82 94 82H196" fill="none" stroke="#ffffff" stroke-opacity=".42"
+        stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- </> -->
+  <path d="M132 182L96 224L132 266" fill="none" stroke="url(#g-l)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202 182L238 224L202 266" fill="none" stroke="url(#g-r)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M183 176L153 272" fill="none" stroke="#7fb3b0" stroke-opacity=".85" stroke-width="11" stroke-linecap="round"/>
+  <!-- >_ -->
+  <path d="M96 300L116 314L96 328" fill="none" stroke="#7d8fc0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 331H158" fill="none" stroke="#7d8fc0" stroke-width="9" stroke-linecap="round"/>
+</g>
+</svg>
